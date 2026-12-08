@@ -1,0 +1,10 @@
+^C:\USERS\MANAS\DOWNLOADS\VIZ\BUILD\GRAPHICS\_DEPS\GLM-SUBBUILD\CMAKEFILES\2BDFB36EBF5B714D1B04D1FDE041AC3F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/manas/Downloads/VIZ/build/graphics/_deps/glm-subbuild -BC:/Users/manas/Downloads/VIZ/build/graphics/_deps/glm-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glm-subbuild/glm-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

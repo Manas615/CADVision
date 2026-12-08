@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glfw-subbuild\CMakeFiles\f1610202708d20dac51ef62b3178184b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{666FD536-C108-38B4-8A73-28B564B9595D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

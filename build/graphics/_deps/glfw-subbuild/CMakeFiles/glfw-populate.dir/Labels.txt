@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f1610202708d20dac51ef62b3178184b/glfw-populate.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/233e746f4578a0fd1b9c5d04de65ee34/glfw-populate-complete.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-build.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-configure.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-download.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-install.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-mkdir.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-patch.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-test.rule
+C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glfw-subbuild/CMakeFiles/f437b957dd0b2f70eefbdc0a5be623a7/glfw-populate-update.rule

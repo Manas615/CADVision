@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\72dcdd4a15d0d35d0b838472fd80788f\glm-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\de17c8a02a2a43a55b335c27a5d43016\glm-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\2bdfb36ebf5b714d1b04d1fde041ac3f\glm-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glm-subbuild\CMakeFiles\glm-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{00AD8ECD-BD7C-3A00-B8E7-4AC98D19E795}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

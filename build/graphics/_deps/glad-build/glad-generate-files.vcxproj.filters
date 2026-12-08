@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\CMakeFiles\067d98e739bbae6522fb461a4ea3bd60\glad.h.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\CMakeFiles\00f14cd2e0db9c8b9737ae1d5106b55f\glad-generate-files.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glad-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glad-build\CMakeFiles\glad-generate-files" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{464FE07A-7A25-30DA-828E-9601CB63FF45}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

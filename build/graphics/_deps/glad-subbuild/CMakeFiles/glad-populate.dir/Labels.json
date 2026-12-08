@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/glad-populate"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/a10e3b8c7369f2042b999b443f631166/glad-populate.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/239d10a259b0a651f2494877319398b0/glad-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/manas/Downloads/VIZ/build/graphics/_deps/glad-subbuild/CMakeFiles/98bffcb81d2f729a85c894ebdede2ab4/glad-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glad-populate"
+		],
+		"name" : "glad-populate"
+	}
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\CMakeFiles\d2a77a2290752e5c7376ceb28403b1c6\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{464FE07A-7A25-30DA-828E-9601CB63FF45}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

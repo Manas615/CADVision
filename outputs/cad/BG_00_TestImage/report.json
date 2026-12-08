@@ -1,0 +1,740 @@
+{
+  "sample": "BG_00_TestImage",
+  "overall_status": "MISSING_COMPONENTS",
+  "total_components": 32,
+  "detected_components": 12,
+  "absent_components": 2,
+  "uncertain_components": 18,
+  "processing_seconds": 6.5537,
+  "thresholds": {
+    "present_threshold": 0.52,
+    "absent_threshold": 0.36
+  },
+  "registration": {
+    "registration_method": "gradient_ecc",
+    "registration_score": 0.6261,
+    "sift_inliers": 0,
+    "homography": [
+      [
+        1.0235124826431274,
+        0.0036840951070189476,
+        -53.09749984741211
+      ],
+      [
+        -0.008763575926423073,
+        1.008766770362854,
+        6.652401447296143
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "confidence_note": "Heuristic multi-cue structural + feature evidence score, not a calibrated probability.",
+  "components": [
+    {
+      "part_name": "side_cover",
+      "cad_pixel_value": 1,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 4333,
+      "matched_area": null,
+      "cad_bbox": [
+        2060,
+        454,
+        1,
+        181
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "box",
+      "cad_pixel_value": 2,
+      "status": "PRESENT",
+      "confidence": 0.9161,
+      "cad_area": 2672128,
+      "matched_area": 2352854,
+      "cad_bbox": [
+        1255,
+        193,
+        1819,
+        1927
+      ],
+      "real_bbox": [
+        1225,
+        176,
+        1882,
+        1973
+      ],
+      "edge_ncc": 0.3775,
+      "ring_mag": 3.494,
+      "int_mag": 1.317,
+      "ori_cos": 0.3523,
+      "matches": 3,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "slanted_plate",
+      "cad_pixel_value": 3,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 358,
+      "matched_area": null,
+      "cad_bbox": [
+        1549,
+        1176,
+        12,
+        1
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "small_washer_2",
+      "cad_pixel_value": 4,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 700,
+      "matched_area": null,
+      "cad_bbox": [
+        1719,
+        2027,
+        21,
+        23
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "small_washer_1",
+      "cad_pixel_value": 5,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 531,
+      "matched_area": null,
+      "cad_bbox": [
+        2039,
+        1529,
+        1,
+        28
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "large_washer_5",
+      "cad_pixel_value": 6,
+      "status": "PRESENT",
+      "confidence": 0.866,
+      "cad_area": 13900,
+      "matched_area": 18765,
+      "cad_bbox": [
+        1518,
+        1897,
+        233,
+        158
+      ],
+      "real_bbox": [
+        1499,
+        1910,
+        257,
+        179
+      ],
+      "edge_ncc": 0.2951,
+      "ring_mag": 3.206,
+      "int_mag": 2.651,
+      "ori_cos": 0.4385,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "large_washer_4",
+      "cad_pixel_value": 7,
+      "status": "PRESENT",
+      "confidence": 0.8597,
+      "cad_area": 25265,
+      "matched_area": 34108,
+      "cad_bbox": [
+        1405,
+        919,
+        284,
+        257
+      ],
+      "real_bbox": [
+        1371,
+        917,
+        312,
+        280
+      ],
+      "edge_ncc": 0.3646,
+      "ring_mag": 3.219,
+      "int_mag": 2.296,
+      "ori_cos": 0.4365,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "large_washer_3",
+      "cad_pixel_value": 8,
+      "status": "PRESENT",
+      "confidence": 0.9144,
+      "cad_area": 12519,
+      "matched_area": 16901,
+      "cad_bbox": [
+        2553,
+        1851,
+        229,
+        172
+      ],
+      "real_bbox": [
+        2560,
+        1862,
+        255,
+        194
+      ],
+      "edge_ncc": 0.1328,
+      "ring_mag": 3.088,
+      "int_mag": 3.109,
+      "ori_cos": 0.5446,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "large_washer_2",
+      "cad_pixel_value": 9,
+      "status": "PRESENT",
+      "confidence": 0.8683,
+      "cad_area": 17053,
+      "matched_area": 23022,
+      "cad_bbox": [
+        2040,
+        1433,
+        251,
+        207
+      ],
+      "real_bbox": [
+        2024,
+        1436,
+        277,
+        229
+      ],
+      "edge_ncc": 0.2702,
+      "ring_mag": 3.267,
+      "int_mag": 2.723,
+      "ori_cos": 0.4253,
+      "matches": 2,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "large_washer_1",
+      "cad_pixel_value": 10,
+      "status": "ABSENT",
+      "confidence": 0.2,
+      "cad_area": 23389,
+      "matched_area": null,
+      "cad_bbox": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "real_bbox": [
+        2676,
+        892,
+        305,
+        277
+      ],
+      "edge_ncc": 0.2234,
+      "ring_mag": 0.667,
+      "int_mag": 0.002,
+      "ori_cos": 0.0964,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Missing boundary/interior structural evidence at registered CAD location"
+    },
+    {
+      "part_name": "M10_nuts_5",
+      "cad_pixel_value": 11,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 291,
+      "matched_area": null,
+      "cad_bbox": [
+        1712,
+        1968,
+        1,
+        17
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M10_nuts_4",
+      "cad_pixel_value": 12,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 211,
+      "matched_area": null,
+      "cad_bbox": [
+        2595,
+        634,
+        10,
+        1
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M10_nuts_3",
+      "cad_pixel_value": 13,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 199,
+      "matched_area": null,
+      "cad_bbox": [
+        1243,
+        918,
+        1,
+        27
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M10_nuts_2",
+      "cad_pixel_value": 14,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 72,
+      "matched_area": null,
+      "cad_bbox": [
+        1572,
+        2068,
+        4,
+        3
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M10_nuts_1",
+      "cad_pixel_value": 15,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 105,
+      "matched_area": null,
+      "cad_bbox": [
+        2706,
+        1892,
+        4,
+        2
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M8_nuts_3",
+      "cad_pixel_value": 16,
+      "status": "PRESENT",
+      "confidence": 0.8607,
+      "cad_area": 6476,
+      "matched_area": 8242,
+      "cad_bbox": [
+        2577,
+        634,
+        71,
+        111
+      ],
+      "real_bbox": [
+        2548,
+        630,
+        93,
+        131
+      ],
+      "edge_ncc": 0.329,
+      "ring_mag": 2.749,
+      "int_mag": 2.519,
+      "ori_cos": 0.4892,
+      "matches": 1,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "M8_nuts_6",
+      "cad_pixel_value": 17,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 267,
+      "matched_area": null,
+      "cad_bbox": [
+        2800,
+        1124,
+        7,
+        1
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M8_nuts_5",
+      "cad_pixel_value": 18,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 114,
+      "matched_area": null,
+      "cad_bbox": [
+        2863,
+        1104,
+        5,
+        5
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M8_nuts_4",
+      "cad_pixel_value": 19,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 84,
+      "matched_area": null,
+      "cad_bbox": [
+        2146,
+        1480,
+        3,
+        1
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M8_nuts_1",
+      "cad_pixel_value": 20,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 394,
+      "matched_area": null,
+      "cad_bbox": [
+        2776,
+        1124,
+        24,
+        1
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "M8_nuts_2",
+      "cad_pixel_value": 21,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 109,
+      "matched_area": null,
+      "cad_bbox": [
+        1262,
+        894,
+        1,
+        3
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "cad_pixel_value": 22,
+      "status": "PRESENT",
+      "confidence": 0.8272,
+      "cad_area": 20255,
+      "matched_area": 27344,
+      "cad_bbox": [
+        2590,
+        1884,
+        172,
+        158
+      ],
+      "real_bbox": [
+        2606,
+        1887,
+        197,
+        179
+      ],
+      "edge_ncc": 0.0601,
+      "ring_mag": 3.035,
+      "int_mag": 3.344,
+      "ori_cos": 0.3674,
+      "matches": 1,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "cad_pixel_value": 23,
+      "status": "PRESENT",
+      "confidence": 0.7804,
+      "cad_area": 24809,
+      "matched_area": 33492,
+      "cad_bbox": [
+        2080,
+        1471,
+        179,
+        182
+      ],
+      "real_bbox": [
+        2092,
+        1439,
+        204,
+        204
+      ],
+      "edge_ncc": 0.1485,
+      "ring_mag": 3.456,
+      "int_mag": 3.18,
+      "ori_cos": 0.3304,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "cad_pixel_value": 24,
+      "status": "ABSENT",
+      "confidence": 0.2,
+      "cad_area": 30682,
+      "matched_area": null,
+      "cad_bbox": [
+        2699,
+        931,
+        217,
+        193
+      ],
+      "real_bbox": [
+        2719,
+        942,
+        242,
+        214
+      ],
+      "edge_ncc": 0.3231,
+      "ring_mag": 0.695,
+      "int_mag": 0.055,
+      "ori_cos": 0.1533,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Missing boundary/interior structural evidence at registered CAD location"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "cad_pixel_value": 25,
+      "status": "PRESENT",
+      "confidence": 0.7923,
+      "cad_area": 31493,
+      "matched_area": 41266,
+      "cad_bbox": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "real_bbox": [
+        1459,
+        925,
+        214,
+        234
+      ],
+      "edge_ncc": 0.1941,
+      "ring_mag": 3.378,
+      "int_mag": 2.835,
+      "ori_cos": 0.3266,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "cad_pixel_value": 26,
+      "status": "PRESENT",
+      "confidence": 0.8012,
+      "cad_area": 20102,
+      "matched_area": 27138,
+      "cad_bbox": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "real_bbox": [
+        1507,
+        1913,
+        179,
+        181
+      ],
+      "edge_ncc": 0.1244,
+      "ring_mag": 3.336,
+      "int_mag": 3.131,
+      "ori_cos": 0.395,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "cad_pixel_value": 27,
+      "status": "PRESENT",
+      "confidence": 1.0,
+      "cad_area": 3107,
+      "matched_area": 4194,
+      "cad_bbox": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "real_bbox": [
+        1230,
+        892,
+        58,
+        154
+      ],
+      "edge_ncc": 0.3665,
+      "ring_mag": 4.188,
+      "int_mag": 3.908,
+      "ori_cos": 0.4601,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "cad_pixel_value": 28,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 18,
+      "matched_area": null,
+      "cad_bbox": [
+        2580,
+        659,
+        4,
+        2
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "cad_pixel_value": 29,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 0,
+      "matched_area": null,
+      "cad_bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "cad_pixel_value": 30,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 0,
+      "matched_area": null,
+      "cad_bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "cad_pixel_value": 31,
+      "status": "UNCERTAIN",
+      "confidence": 0.0,
+      "cad_area": 0,
+      "matched_area": null,
+      "cad_bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "real_bbox": null,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Occluded or negligible visible area in CAD mask view"
+    },
+    {
+      "part_name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "cad_pixel_value": 32,
+      "status": "PRESENT",
+      "confidence": 0.9674,
+      "cad_area": 5553,
+      "matched_area": 7497,
+      "cad_bbox": [
+        2494,
+        660,
+        97,
+        63
+      ],
+      "real_bbox": [
+        2477,
+        650,
+        121,
+        86
+      ],
+      "edge_ncc": 0.2443,
+      "ring_mag": 3.423,
+      "int_mag": 3.702,
+      "ori_cos": 0.504,
+      "matches": 0,
+      "inliers": 0,
+      "reason": "Consistent boundary gradient, interior relief, and orientation evidence"
+    }
+  ]
+}

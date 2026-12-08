@@ -1,0 +1,72 @@
+[
+  {
+    "sample": "BG_00",
+    "overall_status": "REVIEW_REQUIRED",
+    "total_components": 32,
+    "detected_components": 14,
+    "absent_components": 0,
+    "uncertain_components": 18,
+    "processing_seconds": 6.5965,
+    "registration_method": "gradient_ecc",
+    "registration_score": 0.6912,
+    "absent_parts": []
+  },
+  {
+    "sample": "BG_00_TestImage",
+    "overall_status": "MISSING_COMPONENTS",
+    "total_components": 32,
+    "detected_components": 12,
+    "absent_components": 2,
+    "uncertain_components": 18,
+    "processing_seconds": 6.5537,
+    "registration_method": "gradient_ecc",
+    "registration_score": 0.6261,
+    "absent_parts": [
+      "large_washer_1",
+      "hex nut style 1 gradeab_iso-7_BRep_1.021"
+    ]
+  },
+  {
+    "sample": "BG_00_TestImage2",
+    "overall_status": "MISSING_COMPONENTS",
+    "total_components": 32,
+    "detected_components": 13,
+    "absent_components": 1,
+    "uncertain_components": 18,
+    "processing_seconds": 7.0744,
+    "registration_method": "gradient_ecc",
+    "registration_score": 0.6915,
+    "absent_parts": [
+      "large_washer_1"
+    ]
+  },
+  {
+    "sample": "BG_00_TestImage3",
+    "overall_status": "MISSING_COMPONENTS",
+    "total_components": 32,
+    "detected_components": 13,
+    "absent_components": 1,
+    "uncertain_components": 18,
+    "processing_seconds": 6.8207,
+    "registration_method": "gradient_ecc",
+    "registration_score": 0.6897,
+    "absent_parts": [
+      "hex nut style 1 gradeab_iso-7_BRep_1.017"
+    ]
+  },
+  {
+    "sample": "TestCase2/BG_00",
+    "overall_status": "MISSING_COMPONENTS",
+    "total_components": 32,
+    "detected_components": 6,
+    "absent_components": 2,
+    "uncertain_components": 24,
+    "processing_seconds": 4.1434,
+    "registration_method": "gradient_ecc",
+    "registration_score": 0.7129,
+    "absent_parts": [
+      "Bolts_M8_2",
+      "Bolts_M8_1"
+    ]
+  }
+]

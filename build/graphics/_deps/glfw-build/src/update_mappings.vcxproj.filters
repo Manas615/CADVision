@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\CMakeFiles\3d7bf301c8d4c88885dc6d1c841121fd\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glfw-src\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glfw-src\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glfw-src\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\manas\Downloads\VIZ\build\graphics\_deps\glfw-build\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{464FE07A-7A25-30DA-828E-9601CB63FF45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1AAC245C-F019-3BB0-B89D-3B7078A692E7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
